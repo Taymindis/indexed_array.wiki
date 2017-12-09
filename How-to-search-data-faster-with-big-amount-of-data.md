@@ -1,0 +1,1 @@
+[Reference](https://minikawoon.quora.com/How-to-search-data-faster-on-big-amount-of-data-in-C-C++)
