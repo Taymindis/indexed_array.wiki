@@ -1,1 +1,1 @@
-Welcome to the binary_array wiki!
+Welcome to the indexed_array wiki!
